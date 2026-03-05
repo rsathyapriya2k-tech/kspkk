@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Secret</title>
+
+<style>
+body{
+    font-family: Arial;
+    background:#ffe6f0;
+    text-align:center;
+    padding-top:120px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    width:350px;
+    margin:auto;
+    box-shadow:0px 0px 10px gray;
+}
+
+button{
+    padding:10px 20px;
+    font-size:18px;
+    background:#ff4d88;
+    color:white;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+img{
+    width:200px;
+}
+
+#apology{
+    display:none;
+}
+</style>
+
+<script>
+function showSorry(){
+document.getElementById("secret").style.display="none";
+document.getElementById("apology").style.display="block";
+}
+</script>
+
+</head>
+
+<body>
+
+<!-- Secret Page -->
+<div id="secret">
+<h2>I have something to tell you... 🥺</h2>
+<p>Click the button to see it</p>
+
+<button onclick="showSorry()">Open</button>
+</div>
+
+<!-- Apology Card -->
+<div id="apology" class="card">
+
+<h1>KK maa 🥺</h1>
+
+<img src="ksp.img.jpeg">
+
+<p>
+I’m sorry for the fight.  
+You mean a lot to me.  
+Please don't stay angry with me.  
+Nee illama iruka Mudiyathu butluu ma..🥺  
+Can we be friends papa? ❤️
+</p>
+
+<p><b>I Miss You kk thangapulla ❤️‍🩹</b></p>
+
+</div>
+
+</body>
+</html>
